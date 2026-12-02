@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/566f12a3-0f02-4041-86ee-220ed5c4d65a
 
 
 
-> 🔊 Turn the sound on. The promo is a standalone GSAP animation built from the site's real copy, colours, fonts and icons, with a soundtrack synthesized in code.
+> 🔊 Turn the sound on
 
 ## Tech stack
 
