@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/480603bb-de02-46af-9228-c36288bcb34d
 
 
 
-> 🔊 Turn the sound on
+> Turn the sound on/
 
 ## Tech stack
 
