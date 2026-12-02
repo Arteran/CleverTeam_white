@@ -1,21 +1,3 @@
-export const COLORS = {
-  bgBase:       '#060E08',
-  bgSurface:    '#111714',
-  bgElevated:   '#1C2220',
-  bgGreen:      '#183A28',
-  bgDeepGreen:  '#0F2318',
-  bgNav:        '#0D1410',
-  signalGreen:  '#3EBF72',
-  forestGreen:  '#2E6B45',
-  lightGreen:   '#A8D5B5',
-  mutedGreen:   '#4A5E54',
-  dimGreen:     '#2A3E32',
-  textPrimary:  '#F8FAF9',
-  textSecondary:'#9BA89F',
-  textMuted:    '#4A5E54',
-  border:       '#1E2E26',
-} as const;
-
 export interface Service {
   id: number;
   slug: string;
@@ -47,11 +29,6 @@ export const STATS: Stat[] = [
   { value: 727,   label: 'КЛІЄНТІВ',    descriptor: 'обрали нас партнером' },
   { value: 32850, label: 'КОНТЕЙНЕРІВ', descriptor: 'перевезено з Одеси' },
   { value: 8535,  label: 'ВАНТАЖІВ',    descriptor: 'розмитнено без затримок' },
-];
-
-export const PARTNERS = [
-  'АЛЬЦЕСТ','FACKELMANN','GREIF','HYSON','TARLTON','АВ МЕТАЛ ГРУП',
-  'MASTERPLAST','ОЛІЯР','ВЕНА','VENTS','ELECTRUM','Можливо Ви?',
 ];
 
 export const CONTACT = {
