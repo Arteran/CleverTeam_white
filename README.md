@@ -4,7 +4,10 @@ A landing page for **Clever Team**, a multimodal logistics company from Odesa. C
 
 
 
-https://github.com/user-attachments/assets/566f12a3-0f02-4041-86ee-220ed5c4d65a
+
+
+https://github.com/user-attachments/assets/480603bb-de02-46af-9228-c36288bcb34d
+
 
 
 
